@@ -1,0 +1,31 @@
+{"id": 1, "text": "How do I reset my password?", "category": "account", "expected_tier": "fast"}
+{"id": 2, "text": "Where can I download my invoice for last month?", "category": "billing", "expected_tier": "fast"}
+{"id": 3, "text": "How do I change the email address on my account?", "category": "account", "expected_tier": "fast"}
+{"id": 4, "text": "The app keeps asking me to update. How do I do that?", "category": "technical", "expected_tier": "fast"}
+{"id": 5, "text": "What payment methods do you accept?", "category": "billing", "expected_tier": "fast"}
+{"id": 6, "text": "How do I turn on two-factor authentication?", "category": "account", "expected_tier": "fast"}
+{"id": 7, "text": "Can I change my username?", "category": "account", "expected_tier": "fast"}
+{"id": 8, "text": "How do I export my data to a CSV file?", "category": "technical", "expected_tier": "fast"}
+{"id": 9, "text": "What are your customer support hours?", "category": "other", "expected_tier": "fast"}
+{"id": 10, "text": "How do I update the credit card on file?", "category": "billing", "expected_tier": "fast"}
+{"id": 11, "text": "Is there a dark mode in the app?", "category": "technical", "expected_tier": "fast"}
+{"id": 12, "text": "How do I log out of all my devices at once?", "category": "account", "expected_tier": "fast"}
+{"id": 13, "text": "Do you offer a student discount?", "category": "billing", "expected_tier": "fast"}
+{"id": 14, "text": "How do I add a team member to my workspace?", "category": "account", "expected_tier": "fast"}
+{"id": 15, "text": "Where can I find the API documentation?", "category": "technical", "expected_tier": "fast"}
+{"id": 16, "text": "Can you email me a receipt for my last payment?", "category": "billing", "expected_tier": "fast"}
+{"id": 17, "text": "How do I delete a saved shipping address?", "category": "account", "expected_tier": "fast"}
+{"id": 18, "text": "Do you have a mobile app for Android?", "category": "other", "expected_tier": "fast"}
+{"id": 19, "text": "The dashboard loads a bit slowly sometimes. Any tips?", "category": "technical", "expected_tier": "fast"}
+{"id": 20, "text": "How do I unsubscribe from your marketing emails?", "category": "other", "expected_tier": "fast"}
+{"id": 21, "text": "I was charged twice this month and want a refund for the duplicate payment.", "category": "billing", "expected_tier": "smart"}
+{"id": 22, "text": "I want to cancel my annual plan today and get a prorated refund for the unused months.", "category": "billing", "expected_tier": "smart"}
+{"id": 23, "text": "Someone logged into my account from another country and changed my password. I think this is fraud and I need access back.", "category": "account", "expected_tier": "smart"}
+{"id": 24, "text": "I am disputing invoice #4821 because it includes add-ons we never ordered. Please put the payment on hold.", "category": "billing", "expected_tier": "smart"}
+{"id": 25, "text": "Sync has been not working since Tuesday's update and our whole team of 40 people is blocked.", "category": "technical", "expected_tier": "smart"}
+{"id": 26, "text": "Our legal team needs your data processing agreement and confirmation of where customer data is stored before we renew.", "category": "other", "expected_tier": "smart"}
+{"id": 27, "text": "Please escalate this. It is the third time I am contacting you about exports failing and nobody has followed up.", "category": "technical", "expected_tier": "smart"}
+{"id": 28, "text": "After the latest update, uploads over 2 GB fail halfway with error 504. I cleared the cache, reinstalled, tried two browsers and another network, and our month-end close depends on these files.", "category": "technical", "expected_tier": "smart"}
+{"id": 29, "text": "My company was billed for 25 seats but we only have 12 active users, and the seat count went up without anyone on our side approving it.", "category": "billing", "expected_tier": "smart"}
+{"id": 30, "text": "We are a small clinic and use your scheduling tool every day. Since this morning, appointments booked through the online form are not showing up on the staff calendar, although patients receive confirmation emails. We tried logging out and back in, checked the calendar permissions, and created a test booking, which also did not appear. This is causing double bookings and we need help urgently.", "category": "technical", "expected_tier": "smart"}
+{"id": 31, "text": "Someone changed my email and it wasn't me.", "category": "account", "expected_tier": "smart"}

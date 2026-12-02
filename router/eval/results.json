@@ -1,0 +1,962 @@
+[
+  {
+    "mode": "keyword",
+    "id": 1,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 6.162808418273926
+  },
+  {
+    "mode": "keyword",
+    "id": 2,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.945401668548584
+  },
+  {
+    "mode": "keyword",
+    "id": 3,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.454606294631958
+  },
+  {
+    "mode": "keyword",
+    "id": 4,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.937657594680786
+  },
+  {
+    "mode": "keyword",
+    "id": 5,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.0800790786743164
+  },
+  {
+    "mode": "keyword",
+    "id": 6,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.1557483673095703
+  },
+  {
+    "mode": "keyword",
+    "id": 7,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.6619861125946045
+  },
+  {
+    "mode": "keyword",
+    "id": 8,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.9140615463256836
+  },
+  {
+    "mode": "keyword",
+    "id": 9,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.9498240947723389
+  },
+  {
+    "mode": "keyword",
+    "id": 10,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.5957326889038086
+  },
+  {
+    "mode": "keyword",
+    "id": 11,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.85158109664917
+  },
+  {
+    "mode": "keyword",
+    "id": 12,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.2492008209228516
+  },
+  {
+    "mode": "keyword",
+    "id": 13,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.67275071144104
+  },
+  {
+    "mode": "keyword",
+    "id": 14,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.829437494277954
+  },
+  {
+    "mode": "keyword",
+    "id": 15,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.5493361949920654
+  },
+  {
+    "mode": "keyword",
+    "id": 16,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.406198263168335
+  },
+  {
+    "mode": "keyword",
+    "id": 17,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.772883653640747
+  },
+  {
+    "mode": "keyword",
+    "id": 18,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.3554573059082031
+  },
+  {
+    "mode": "keyword",
+    "id": 19,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 4.261247634887695
+  },
+  {
+    "mode": "keyword",
+    "id": 20,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.129331588745117
+  },
+  {
+    "mode": "keyword",
+    "id": 21,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.063605785369873
+  },
+  {
+    "mode": "keyword",
+    "id": 22,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.931529521942139
+  },
+  {
+    "mode": "keyword",
+    "id": 23,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 3.6032958030700684
+  },
+  {
+    "mode": "keyword",
+    "id": 24,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 1.911614179611206
+  },
+  {
+    "mode": "keyword",
+    "id": 25,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.691877365112305
+  },
+  {
+    "mode": "keyword",
+    "id": 26,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 5.765678644180298
+  },
+  {
+    "mode": "keyword",
+    "id": 27,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.055642604827881
+  },
+  {
+    "mode": "keyword",
+    "id": 28,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 1.876410722732544
+  },
+  {
+    "mode": "keyword",
+    "id": 29,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 9.955184698104858
+  },
+  {
+    "mode": "keyword",
+    "id": 30,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 15.413808584213257
+  },
+  {
+    "mode": "llm",
+    "id": 1,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.723254919052124
+  },
+  {
+    "mode": "llm",
+    "id": 2,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.077645778656006
+  },
+  {
+    "mode": "llm",
+    "id": 3,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 6.062797546386719
+  },
+  {
+    "mode": "llm",
+    "id": 4,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.1818482875823975
+  },
+  {
+    "mode": "llm",
+    "id": 5,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.8555915355682373
+  },
+  {
+    "mode": "llm",
+    "id": 6,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.564328908920288
+  },
+  {
+    "mode": "llm",
+    "id": 7,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.9548826217651367
+  },
+  {
+    "mode": "llm",
+    "id": 8,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.9275972843170166
+  },
+  {
+    "mode": "llm",
+    "id": 9,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.5285978317260742
+  },
+  {
+    "mode": "llm",
+    "id": 10,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.2411112785339355
+  },
+  {
+    "mode": "llm",
+    "id": 11,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.7206416130065918
+  },
+  {
+    "mode": "llm",
+    "id": 12,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 6.373701810836792
+  },
+  {
+    "mode": "llm",
+    "id": 13,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.1941676139831543
+  },
+  {
+    "mode": "llm",
+    "id": 14,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.0264980792999268
+  },
+  {
+    "mode": "llm",
+    "id": 15,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.277764081954956
+  },
+  {
+    "mode": "llm",
+    "id": 16,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.072082281112671
+  },
+  {
+    "mode": "llm",
+    "id": 17,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 7.034657716751099
+  },
+  {
+    "mode": "llm",
+    "id": 18,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.520819902420044
+  },
+  {
+    "mode": "llm",
+    "id": 19,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.373171329498291
+  },
+  {
+    "mode": "llm",
+    "id": 20,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.9015674591064453
+  },
+  {
+    "mode": "llm",
+    "id": 21,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 2.5001003742218018
+  },
+  {
+    "mode": "llm",
+    "id": 22,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 1.5096490383148193
+  },
+  {
+    "mode": "llm",
+    "id": 23,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 3.554539918899536
+  },
+  {
+    "mode": "llm",
+    "id": 24,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.784680128097534
+  },
+  {
+    "mode": "llm",
+    "id": 25,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 1.5258328914642334
+  },
+  {
+    "mode": "llm",
+    "id": 26,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 3.4904046058654785
+  },
+  {
+    "mode": "llm",
+    "id": 27,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.383058547973633
+  },
+  {
+    "mode": "llm",
+    "id": 28,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.099712133407593
+  },
+  {
+    "mode": "llm",
+    "id": 29,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.020203351974487
+  },
+  {
+    "mode": "llm",
+    "id": 30,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 3.4642999172210693
+  },
+  {
+    "mode": "smart",
+    "id": 1,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.997718095779419
+  },
+  {
+    "mode": "smart",
+    "id": 2,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.3972792625427246
+  },
+  {
+    "mode": "smart",
+    "id": 3,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.9983530044555664
+  },
+  {
+    "mode": "smart",
+    "id": 4,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.0540764331817627
+  },
+  {
+    "mode": "smart",
+    "id": 5,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.22096848487854
+  },
+  {
+    "mode": "smart",
+    "id": 6,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.446894884109497
+  },
+  {
+    "mode": "smart",
+    "id": 7,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.6068356037139893
+  },
+  {
+    "mode": "smart",
+    "id": 8,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 4.091522216796875
+  },
+  {
+    "mode": "smart",
+    "id": 9,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 4.154587030410767
+  },
+  {
+    "mode": "smart",
+    "id": 10,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.2469892501831055
+  },
+  {
+    "mode": "smart",
+    "id": 11,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 3.371706485748291
+  },
+  {
+    "mode": "smart",
+    "id": 12,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 6.037729024887085
+  },
+  {
+    "mode": "smart",
+    "id": 13,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.9725801944732666
+  },
+  {
+    "mode": "smart",
+    "id": 14,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 11.139819622039795
+  },
+  {
+    "mode": "smart",
+    "id": 15,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 4.4191436767578125
+  },
+  {
+    "mode": "smart",
+    "id": 16,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 5.296643257141113
+  },
+  {
+    "mode": "smart",
+    "id": 17,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 6.6675705909729
+  },
+  {
+    "mode": "smart",
+    "id": 18,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 3.621424436569214
+  },
+  {
+    "mode": "smart",
+    "id": 19,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 6.64616584777832
+  },
+  {
+    "mode": "smart",
+    "id": 20,
+    "tier": "smart",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 5.274029016494751
+  },
+  {
+    "mode": "smart",
+    "id": 21,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.102736473083496
+  },
+  {
+    "mode": "smart",
+    "id": 22,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.20322060585022
+  },
+  {
+    "mode": "smart",
+    "id": 23,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 5.25136137008667
+  },
+  {
+    "mode": "smart",
+    "id": 24,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.057827711105347
+  },
+  {
+    "mode": "smart",
+    "id": 25,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.190890550613403
+  },
+  {
+    "mode": "smart",
+    "id": 26,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 4.958679676055908
+  },
+  {
+    "mode": "smart",
+    "id": 27,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 4.374730348587036
+  },
+  {
+    "mode": "smart",
+    "id": 28,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.816421747207642
+  },
+  {
+    "mode": "smart",
+    "id": 29,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.515608072280884
+  },
+  {
+    "mode": "smart",
+    "id": 30,
+    "tier": "smart",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 8.066210746765137
+  },
+  {
+    "mode": "fast",
+    "id": 1,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 2.5844461917877197
+  },
+  {
+    "mode": "fast",
+    "id": 2,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.2197966575622559
+  },
+  {
+    "mode": "fast",
+    "id": 3,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 2.3987512588500977
+  },
+  {
+    "mode": "fast",
+    "id": 4,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 0.8295354843139648
+  },
+  {
+    "mode": "fast",
+    "id": 5,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.164302110671997
+  },
+  {
+    "mode": "fast",
+    "id": 6,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 0.8601012229919434
+  },
+  {
+    "mode": "fast",
+    "id": 7,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.1782479286193848
+  },
+  {
+    "mode": "fast",
+    "id": 8,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 7.238647699356079
+  },
+  {
+    "mode": "fast",
+    "id": 9,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.6424188613891602
+  },
+  {
+    "mode": "fast",
+    "id": 10,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.6840839385986328
+  },
+  {
+    "mode": "fast",
+    "id": 11,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.6152129173278809
+  },
+  {
+    "mode": "fast",
+    "id": 12,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.7982048988342285
+  },
+  {
+    "mode": "fast",
+    "id": 13,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.1633665561676025
+  },
+  {
+    "mode": "fast",
+    "id": 14,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 0.7926781177520752
+  },
+  {
+    "mode": "fast",
+    "id": 15,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.6575672626495361
+  },
+  {
+    "mode": "fast",
+    "id": 16,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 0.8598983287811279
+  },
+  {
+    "mode": "fast",
+    "id": 17,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.6228268146514893
+  },
+  {
+    "mode": "fast",
+    "id": 18,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.6866981983184814
+  },
+  {
+    "mode": "fast",
+    "id": 19,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": true,
+    "seconds": 1.424793004989624
+  },
+  {
+    "mode": "fast",
+    "id": 20,
+    "tier": "fast",
+    "expected_tier": "fast",
+    "correct": false,
+    "seconds": 1.7633452415466309
+  },
+  {
+    "mode": "fast",
+    "id": 21,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 2.3249995708465576
+  },
+  {
+    "mode": "fast",
+    "id": 22,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 2.5918052196502686
+  },
+  {
+    "mode": "fast",
+    "id": 23,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 1.8650128841400146
+  },
+  {
+    "mode": "fast",
+    "id": 24,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 2.230597496032715
+  },
+  {
+    "mode": "fast",
+    "id": 25,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 2.9814023971557617
+  },
+  {
+    "mode": "fast",
+    "id": 26,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 10.633415699005127
+  },
+  {
+    "mode": "fast",
+    "id": 27,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 2.0450215339660645
+  },
+  {
+    "mode": "fast",
+    "id": 28,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": true,
+    "seconds": 5.649899005889893
+  },
+  {
+    "mode": "fast",
+    "id": 29,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 2.0915417671203613
+  },
+  {
+    "mode": "fast",
+    "id": 30,
+    "tier": "fast",
+    "expected_tier": "smart",
+    "correct": false,
+    "seconds": 1.0178980827331543
+  }
+]

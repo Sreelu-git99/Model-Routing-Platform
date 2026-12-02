@@ -1,0 +1,21 @@
+# Argo CD Application: "keep the llm-router namespace in sync with the k8s/ folder in Git"
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: llm-router
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/<your-github-username>/model-routing-platform.git   # ← change
+    targetRevision: main          # the branch to follow
+    path: k8s                     # only this folder (subfolders like k8s/monitoring are NOT included)
+  destination:
+    server: https://kubernetes.default.svc     # this same cluster
+    namespace: llm-router
+  syncPolicy:
+    automated:
+      prune: true                 # delete things you remove from Git
+      selfHeal: true              # undo manual changes made with kubectl
+    syncOptions:
+      - CreateNamespace=true

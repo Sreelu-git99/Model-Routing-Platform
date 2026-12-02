@@ -1,0 +1,12 @@
+# secrets and local settings
+.env
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# eval output
+eval/results.json
+eval/results/
