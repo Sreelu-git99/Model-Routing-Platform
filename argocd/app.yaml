@@ -7,7 +7,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/<your-github-username>/model-routing-platform.git   # ← change
+    repoURL: https://github.com/Sreelu-git99/model-routing-platform.git   # ← change
     targetRevision: main          # the branch to follow
     path: k8s                     # only this folder (subfolders like k8s/monitoring are NOT included)
   destination:
